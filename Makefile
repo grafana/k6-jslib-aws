@@ -4,7 +4,7 @@ CURL ?= curl
 export PATH := $(abspath $(TOOLS_DIR)):$(PATH)
 
 K6_V1 ?= $(TOOLS_DIR)/k6-v1/k6
-K6_V1_VERSION ?= v1.8.2
+K6_V1_VERSION ?= v1.8.3
 K6_V2 ?= $(TOOLS_DIR)/k6-v2/k6
 K6_V2_VERSION ?= v2.3.0
 COMPOSE ?= docker compose
