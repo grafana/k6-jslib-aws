@@ -11,7 +11,7 @@ COMPOSE ?= docker compose
 ESBUILD ?= esbuild
 ESBUILD_VERSION ?= 0.25.12
 BIOME ?= biome
-BIOME_VERSION ?= 2.6.4
+BIOME_VERSION ?= 2.6.9
 LOCAL_BIOME := $(TOOLS_DIR)/biome
 ENTRY_POINTS := $(wildcard src/*.ts)
 
