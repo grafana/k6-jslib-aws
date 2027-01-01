@@ -50,7 +50,7 @@ jobs:
               run: make build
 
             - name: Build the docker-compose stack
-              uses: hoverkraft-tech/compose-action@b659c744ee9bed25aea2307c017ad849bd104433 # v3.2.0
+              uses: hoverkraft-tech/compose-action@e8592fde6da0e5061cc1e8db89fbcc18b927787d # v3.2.5
               with:
                   up-flags: '-d --wait --wait-timeout 300'
                   down-flags: '-v'
